@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+h1{
+    font-size: 3rem;
+    font-weight: 600;
+}
+body{
+    background-color: rgb(228, 240, 240);
+}
